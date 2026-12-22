@@ -1,4 +1,4 @@
-# healperci.us
+# healperci
 
 Perfil Profesional
 Ingeniero de Sistemas con experiencia como Analista y Desarrollador de Sistemas. Especialista en administración de servidores GNU/Linux, BSD, Windows y Mac. Habilidades en optimización de redes y soluciones TI a bajo costo con enfoque en resultados efectivos.
